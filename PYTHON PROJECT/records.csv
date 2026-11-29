@@ -1,0 +1,61 @@
+id,title,category,language,status,priority,created_at,updated_at,deadline,original_code,suggestion,test_result,notes
+SEED0001,Explain list comprehensions,Learning,Other,Draft,Low,2026-09-19T03:51,2026-09-19T03:51,,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Syntax check passed,"Seed scenario 1: normal, boundary, or edge-case review."
+SEED0002,Fix off-by-one loop,Bug fix,Python,Suggested,Medium,2026-10-23T03:51,2026-10-23T03:51,2026-11-27,,,Not tested,"Seed scenario 2: normal, boundary, or edge-case review."
+SEED0003,Refactor calculator functions,Refactoring,Python,Testing,High,2026-09-03T03:51,2026-09-03T03:51,2026-12-14,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 3: normal, boundary, or edge-case review."
+SEED0004,Improve CSV parser,Performance,Python,Passed,Critical,2026-11-12T03:51,2026-11-12T03:51,,,,Not tested,"Seed scenario 4: normal, boundary, or edge-case review."
+SEED0005,Handle empty input,Readability,Python,Needs work,Low,2026-10-14T03:51,2026-10-14T03:51,2026-11-28,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 5: normal, boundary, or edge-case review."
+SEED0006,Optimize duplicate lookup,Other,Python,Archived,Medium,2026-10-26T03:51,2026-10-26T03:51,2026-12-01,,,Syntax check passed,"Seed scenario 6: normal, boundary, or edge-case review."
+SEED0007,Document sorting routine,Learning,Python,Draft,High,2026-10-13T03:51,2026-10-13T03:51,,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 7: normal, boundary, or edge-case review."
+SEED0008,Validate email input,Bug fix,Other,Suggested,Critical,2026-10-07T03:51,2026-10-07T03:51,2026-11-25,,,Not tested,"Seed scenario 8: normal, boundary, or edge-case review."
+SEED0009,Fix dictionary key error,Refactoring,Python,Testing,Low,2026-11-10T03:51,2026-11-10T03:51,2026-12-05,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 9: normal, boundary, or edge-case review."
+SEED0010,Improve exception messages,Performance,Python,Passed,Medium,2026-10-16T03:51,2026-10-16T03:51,,,,Not tested,"Seed scenario 10: normal, boundary, or edge-case review."
+SEED0011,Explain recursion example,Readability,Python,Needs work,High,2026-11-07T03:51,2026-11-07T03:51,2026-12-03,"def calculate(values):
+    return sum(values) / len(values)",,Syntax check passed,"Seed scenario 11: normal, boundary, or edge-case review."
+SEED0012,Add unit conversion tests,Other,Python,Archived,Critical,2026-10-18T03:51,2026-10-18T03:51,2026-12-03,,,Not tested,"Seed scenario 12: normal, boundary, or edge-case review."
+SEED0013,Refactor grade calculator,Learning,Python,Draft,Low,2026-10-27T03:51,2026-10-27T03:51,,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 13: normal, boundary, or edge-case review."
+SEED0014,Check palindrome function,Bug fix,Python,Suggested,Medium,2026-10-30T03:51,2026-10-30T03:51,2026-12-17,,,Not tested,"Seed scenario 14: normal, boundary, or edge-case review."
+SEED0015,Improve file reader,Refactoring,Other,Testing,High,2026-09-19T03:51,2026-09-19T03:51,2026-11-22,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 15: normal, boundary, or edge-case review."
+SEED0016,Handle invalid dates,Performance,Python,Passed,Critical,2026-09-30T03:51,2026-09-30T03:51,,,,Syntax check passed,"Seed scenario 16: normal, boundary, or edge-case review."
+SEED0017,Explain binary search,Readability,Python,Needs work,Low,2026-10-28T03:51,2026-10-28T03:51,2026-11-27,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 17: normal, boundary, or edge-case review."
+SEED0018,Fix nested loop logic,Other,Python,Archived,Medium,2026-08-26T03:51,2026-08-26T03:51,2026-11-16,,,Not tested,"Seed scenario 18: normal, boundary, or edge-case review."
+SEED0019,Add logging to parser,Learning,Python,Draft,High,2026-11-11T03:51,2026-11-11T03:51,,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 19: normal, boundary, or edge-case review."
+SEED0020,Improve menu navigation,Bug fix,Python,Suggested,Critical,2026-11-23T03:51,2026-11-23T03:51,2026-12-13,,,Not tested,"Seed scenario 20: normal, boundary, or edge-case review."
+SEED0021,Validate numeric range,Refactoring,Python,Testing,Low,2026-10-05T03:51,2026-10-05T03:51,2026-12-10,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Syntax check passed,"Seed scenario 21: normal, boundary, or edge-case review."
+SEED0022,Refactor string utilities,Performance,Other,Passed,Medium,2026-08-27T03:51,2026-08-27T03:51,,,,Not tested,"Seed scenario 22: normal, boundary, or edge-case review."
+SEED0023,Fix index boundary,Readability,Python,Needs work,High,2026-09-07T03:51,2026-09-07T03:51,2026-12-12,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 23: normal, boundary, or edge-case review."
+SEED0024,Document API response parser,Other,Python,Archived,Critical,2026-10-05T03:51,2026-10-05T03:51,2026-12-09,,,Not tested,"Seed scenario 24: normal, boundary, or edge-case review."
+SEED0025,Improve function naming,Learning,Python,Draft,Low,2026-11-12T03:51,2026-11-12T03:51,,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 25: normal, boundary, or edge-case review."
+SEED0026,Add test cases for factorial,Bug fix,Python,Suggested,Medium,2026-11-23T03:51,2026-11-23T03:51,2026-11-16,,,Syntax check passed,"Seed scenario 26: normal, boundary, or edge-case review."
+SEED0027,Handle missing file,Refactoring,Python,Testing,High,2026-10-04T03:51,2026-10-04T03:51,2026-12-07,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 27: normal, boundary, or edge-case review."
+SEED0028,Optimize list filtering,Performance,Python,Passed,Critical,2026-10-17T03:51,2026-10-17T03:51,,,,Not tested,"Seed scenario 28: normal, boundary, or edge-case review."
+SEED0029,Explain lambda expression,Readability,Other,Needs work,Low,2026-09-07T03:51,2026-09-07T03:51,2026-11-28,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 29: normal, boundary, or edge-case review."
+SEED0030,Fix type conversion,Other,Python,Archived,Medium,2026-11-06T03:51,2026-11-06T03:51,2026-12-09,,,Not tested,"Seed scenario 30: normal, boundary, or edge-case review."
+SEED0031,Refactor student records,Learning,Python,Draft,High,2026-10-01T03:51,2026-10-01T03:51,,"def calculate(values):
+    return sum(values) / len(values)",,Syntax check passed,"Seed scenario 31: normal, boundary, or edge-case review."
+SEED0032,Add input sanitization,Bug fix,Python,Suggested,Critical,2026-09-11T03:51,2026-09-11T03:51,2026-12-05,,,Not tested,"Seed scenario 32: normal, boundary, or edge-case review."
+SEED0033,Improve report formatting,Refactoring,Python,Testing,Low,2026-09-23T03:51,2026-09-23T03:51,2026-12-01,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 33: normal, boundary, or edge-case review."
+SEED0034,Handle malformed JSON,Performance,Python,Passed,Medium,2026-10-10T03:51,2026-10-10T03:51,,,,Not tested,"Seed scenario 34: normal, boundary, or edge-case review."
+SEED0035,Explain decorators,Readability,Python,Needs work,High,2026-08-27T03:51,2026-08-27T03:51,2026-12-12,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 35: normal, boundary, or edge-case review."
+SEED0036,Fix average calculation,Other,Other,Archived,Critical,2026-10-19T03:51,2026-10-19T03:51,2026-12-02,,,Syntax check passed,"Seed scenario 36: normal, boundary, or edge-case review."
+SEED0037,Add CSV export,Learning,Python,Draft,Low,2026-08-30T03:51,2026-08-30T03:51,,"def calculate(values):
+    return sum(values) / len(values)",Consider validating empty input before division.,Not tested,"Seed scenario 37: normal, boundary, or edge-case review."
+SEED0038,Review sorting algorithm,Bug fix,Python,Suggested,Medium,2026-10-06T03:51,2026-10-06T03:51,2026-12-02,,,Not tested,"Seed scenario 38: normal, boundary, or edge-case review."
+SEED0039,Improve code comments,Refactoring,Python,Testing,High,2026-09-20T03:51,2026-09-20T03:51,2026-12-17,"def calculate(values):
+    return sum(values) / len(values)",,Not tested,"Seed scenario 39: normal, boundary, or edge-case review."
+SEED0040,Check matrix traversal,Performance,Python,Passed,Critical,2026-10-09T03:51,2026-10-09T03:51,,,,Not tested,"Seed scenario 40: normal, boundary, or edge-case review."
